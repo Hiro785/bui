@@ -1,0 +1,63 @@
+body{
+    margin: 20px;
+}
+.card{
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    width: 400px;
+    margin: 0 auto;
+    text-shadow: 2px 2px 5px #2b2839;
+    
+    text-align: center;
+    background-color: #ded6d1;
+    border-bottom:6px solid #575366;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    border-radius: 20px;
+    
+    
+    
+}
+
+.ava{ 
+    width: 150px;
+    overflow: hidden;
+     /* Start the shake animation and make the animation last for 0.5 seconds */
+  animation: shake 0.5s;
+
+  /* When the animation is finished, start again */
+  animation-iteration-count: infinite;
+}
+
+
+.ava{
+    width: 50%; /* Ensures the image fills its container */
+  height: auto;
+  /* Smoothly animates changes to the 'transform' property over 0.5 seconds */
+  transition: transform 0.5s ease
+}
+.ava:hover{
+    transform: scale(1.1);
+}
+.dotted{
+    border: 1px dotted blue
+}
+.join{
+    background-color:#575366 ;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    border: 0;
+    text-shadow: 2px 2px 5px #2b2839;
+    cursor: pointer; /* Changes the cursor to a hand icon on hover */
+  /* Adds a smooth transition effect over 0.3 seconds */
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+
+.join:hover{
+  background-color: #b18b72; /* New background color */
+  color: black;              /* New text color */
+  transform: scale(1.05);    /* Slightly increases the size of the button */
+}
+
